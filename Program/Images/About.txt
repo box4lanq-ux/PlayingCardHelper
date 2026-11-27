@@ -1,0 +1,10 @@
+format of file names:
+
+Card Image:
+c<NumberOfSuit>_<NumberOfCard><on/off>.png
+<NumberOfSuit> : 1,2,3,4
+<NumberOfCard> : 1,2,3...13
+<on/off> : on,off
+
+NotFound.png
+

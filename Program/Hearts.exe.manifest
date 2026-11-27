@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1">
+  <asmv1:assemblyIdentity name="Hearts.exe" version="1.0.0.2" publicKeyToken="d83786781add7d29" language="neutral" processorArchitecture="msil" type="win32" />
+  <description asmv2:iconFile="card.ico" xmlns="urn:schemas-microsoft-com:asm.v1" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="Hearts" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+    <commandLine file="Hearts.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!--
+          UAC Manifest Options
+          If you want to change the Windows User Account Control level replace the 
+          requestedExecutionLevel node with one of the following.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+         If you want to utilize File and Registry Virtualization for backward 
+         compatibility then delete the requestedExecutionLevel node.
+    -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="5" minorVersion="1" buildNumber="2600" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="2.0.50727.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="System.Core" version="3.5.0.0" publicKeyToken="b77a5c561934e089" language="neutral" processorArchitecture="msil" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="WindowsBase" version="3.0.0.0" publicKeyToken="31bf3856ad364e35" language="neutral" processorArchitecture="msil" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Hearts.exe" size="741888">
+      <assemblyIdentity name="Hearts" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+        <dsig:DigestValue>RjASwW41KHC67eA0y/Ow+x+vC1s=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <file name="card.ico" size="355574">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+      <dsig:DigestValue>JMc6nLnQFcjTJ5VxM1g7t0rzahs=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\ResetTrim.png" size="976">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+      <dsig:DigestValue>oAs8kUiF3S594b9rICmplmWS4oo=</dsig:DigestValue>
+    </hash>
+  </file>
+<publisherIdentity name="CN=Alx-PC\Alx" issuerKeyHash="a6d3df2159da3db60b9acbdf6a7b766d853c63b0" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" /><DigestValue>zPy94NmJaFnY8M0Q6+3SZ1mWDlY=</DigestValue></Reference></SignedInfo><SignatureValue>QOT4FTyYKdCU3oEs50As743ZPKDOn0ADrqKl8VutAYrGqL2X2sYvy/owl2pdLv+VIkxkvJ9GB389ZhQl+67Mmquyi8ndxczmqDWuiDf4fpbsX4DKigLc8D7FRqiAiObUk/HRStD9fUP3Hpbp1xh9F+3ic+8ddVp2g2cTUKwUJX8=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>tWllXtvusjMjrS2utN6mDpvu3WkS1aYCzpAN5GrYHDe+uKJ0m2DOCGibIpP7kqKlH6M2FfSOL15DEWJ/IHcZdB8PHx2MVx4PDrJvP0QN51FwdhIfWXw7iqPIQtC5pIV3SJTHPb6QSvdPZe3vaiyf1dIv6imX8WKnsgzW6sswHPM=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="560e965967d2edeb10cdf0d8596889d9e0bdfccc" Description="" Url=""><as:assemblyIdentity name="Hearts.exe" version="1.0.0.2" publicKeyToken="d83786781add7d29" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=Alx-PC\Alx</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" /><DigestValue>O31rpE2XvJtnS7bdNdYawsCEGSI=</DigestValue></Reference></SignedInfo><SignatureValue>pFHWTR26JIpJ4UBHXl1e0YjZRj7lBtcasnDR9sAE8OTE0TJeHTXsHiNN/MSyx//t8qGqGfcZFlqx8Rh03ntt5HbiJ6xbgh9qJH92Jtfb8GfyFHy4G1w3ZASu9qGjrJknJuzhDPkGyI9KIapap6wE3OklVNpYSzqjDzPwFOiEhvI=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>tWllXtvusjMjrS2utN6mDpvu3WkS1aYCzpAN5GrYHDe+uKJ0m2DOCGibIpP7kqKlH6M2FfSOL15DEWJ/IHcZdB8PHx2MVx4PDrJvP0QN51FwdhIfWXw7iqPIQtC5pIV3SJTHPb6QSvdPZe3vaiyf1dIv6imX8WKnsgzW6sswHPM=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIBwTCCASqgAwIBAgIQGp9A2rXP7rdBPHTs0yUiozANBgkqhkiG9w0BAQUFADAfMR0wGwYDVQQDHhQAQQBsAHgALQBQAEMAXABBAGwAeDAeFw0xMTA0MjIxNDQ3MTFaFw0xMjA0MjEyMDQ3MTFaMB8xHTAbBgNVBAMeFABBAGwAeAAtAFAAQwBcAEEAbAB4MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC1aWVe2+6yMyOtLa603qYOm+7daRLVpgLOkA3katgcN764onSbYM4IaJsik/uSoqUfozYV9I4vXkMRYn8gdxl0Hw8fHYxXHg8Osm8/RA3nUXB2Eh9ZfDuKo8hC0LmkhXdIlMc9vpBK909l7e9qLJ/V0i/qKZfxYqeyDNbqyzAc8wIDAQABMA0GCSqGSIb3DQEBBQUAA4GBADzIFTy97zSqMV9G+7P0gfqMzRzAua7dEQJsEHKWkIV0HR9lialYQ8pNxLx/fYpDiy3U4/OViX7Sng/HKbe5f0M8/vtZMa5fBCPKcaljihMfLHhYPJj/JMfDpfgwybL36hIfzpwdlMkSVg5NXBnkxl44cuUXbDE3tB1iVOBGSaYs</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>
