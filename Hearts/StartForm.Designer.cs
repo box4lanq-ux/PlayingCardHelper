@@ -1,4 +1,4 @@
-﻿namespace Hearts
+﻿namespace CardHelper
 {
     partial class StartForm
     {
