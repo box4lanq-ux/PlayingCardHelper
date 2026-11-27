@@ -1,11 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
 using System.Drawing;
 using System.IO;
-using System.Linq;
-using System.Text;
 using System.Windows.Forms;
 
 namespace Hearts
@@ -16,7 +12,7 @@ namespace Hearts
         /// Image Folder
         /// </summary>
         private string _path = AppDomain.CurrentDomain.BaseDirectory + "Images\\";
-            //"d:\\Dropbox\\Hearts\\Images\\";
+        //"d:\\Dropbox\\Hearts\\Images\\";
         /// <summary>
         /// Name of File of Card on hand
         /// <para>0 - Suit, 1 - number of order, 2 - on/off</para>
@@ -26,13 +22,13 @@ namespace Hearts
         private int _currentX = 30;
         private int _startX = 30;
         private int _startY = 10;
-        private int _currentY ;
-        private int _sizeW=39;
-        private int _sizeH=69;
+        private int _currentY;
+        private int _sizeW = 39;
+        private int _sizeH = 69;
         private int _stepW = 10;
         private int _stepH = 10;
-        private List<string> _propertyIndex=new List<string>();
-        private List<PictureProperties> _propertyList=new List<PictureProperties>();
+        private List<string> _propertyIndex = new List<string>();
+        private List<PictureProperties> _propertyList = new List<PictureProperties>();
         private ContextMenuStrip _menu;
         private int _thisSizeH;
         private int _thisSizeW;
@@ -42,25 +38,25 @@ namespace Hearts
         public StartForm()
         {
             InitializeComponent();
-            this.Load+=new EventHandler(StartForm_Load);
-            
+            this.Load += new EventHandler(StartForm_Load);
+
         }
 
-        
-       
+
+
 
         void StartForm_Load(object sender, EventArgs e)
         {
             this.TopMost = true;
             this.ShowIcon = true;
-            
+
 
             checkBoxOnTop.Checked = true;
             checkBox1.Checked = true;
             checkBox2.Checked = true;
             checkBox3.Checked = true;
             checkBox4.Checked = true;
-            checkBox1.Text = Convert.ToChar(9827) + " "+checkBox1.Text;
+            checkBox1.Text = Convert.ToChar(9827) + " " + checkBox1.Text;
             checkBox2.Text = Convert.ToChar(9830) + " " + checkBox2.Text;
             checkBox3.Text = Convert.ToChar(9829) + " " + checkBox3.Text;
             checkBox4.Text = Convert.ToChar(9824) + " " + checkBox4.Text;
@@ -90,14 +86,14 @@ namespace Hearts
 
             foreach (Control cntrl in this.Controls)
             {
-                if(!(cntrl is PictureBox)) continue;
+                if (!(cntrl is PictureBox)) continue;
                 cntrl.MouseClick += new MouseEventHandler(cntrl_MouseClick);
             }
         }
 
         void cntrl_MouseClick(object sender, MouseEventArgs e)
         {
-            PictureBox pictureBox = (PictureBox) sender;
+            PictureBox pictureBox = (PictureBox)sender;
 
 
             ChangePicture(pictureBox);
@@ -107,7 +103,7 @@ namespace Hearts
         {
             int i = _propertyIndex.IndexOf(pictureBox.Name);
 
-            
+
             if (_propertyList[i].IsOn)
             {
                 pictureBox.BackgroundImage = new Bitmap(_propertyList[i].FileOff);
@@ -132,12 +128,12 @@ namespace Hearts
         {
             for (int s = 1; s < 5; s++)
             {
-                
+
                 _currentY = _startY;
                 for (int c = 1; c < 14; c++)
                 {
-                    
-                    DrawCard(s,c);
+
+                    DrawCard(s, c);
                     _currentY += _stepW + _sizeW;
                 }
                 _currentX += _stepH + _sizeH;
@@ -149,9 +145,9 @@ namespace Hearts
                 {
                     this.Width = _currentY + _sizeW;
                 }
-               
+
             }
-            
+
         }
 
         /// <summary>
@@ -169,9 +165,9 @@ namespace Hearts
             properties.Card = numberofOrderCard;
             properties.IsOn = true;
             pictureBox1.Tag = properties;
-            
-            if(!GetFileName(numberOfOrderSuite, numberofOrderCard, properties)) return;
-            
+
+            if (!GetFileName(numberOfOrderSuite, numberofOrderCard, properties)) return;
+
             Bitmap image = new Bitmap(properties.FileOn);
             pictureBox1 = new System.Windows.Forms.PictureBox();
             ((System.ComponentModel.ISupportInitialize)(pictureBox1)).BeginInit();
@@ -195,7 +191,7 @@ namespace Hearts
             _propertyIndex.Add(pictureBox1.Name);
             _propertyList.Add(properties);
 
-            
+
         }
 
         /// <summary>
@@ -207,17 +203,17 @@ namespace Hearts
         private bool GetFileName(int numberOfOrderSuite, int numberofOrderCard, PictureProperties properties)
         {
 
-            string fileName = _path+string.Format(_cardImage, numberOfOrderSuite, numberofOrderCard, "on");
+            string fileName = _path + string.Format(_cardImage, numberOfOrderSuite, numberofOrderCard, "on");
             properties.FileOn = fileName;
             properties.FileOff = _path + string.Format(_cardImage, numberOfOrderSuite, numberofOrderCard, "off");
             if (File.Exists(fileName)) return true;
 
             fileName = _path + "NotFound.png";
-            if(!File.Exists(fileName))
+            if (!File.Exists(fileName))
             {
                 label1.ForeColor = Color.Red;
                 label1.Visible = true;
-                label1.Text = "File Is Not Exists: "+fileName;
+                label1.Text = "File Is Not Exists: " + fileName;
                 return false;
             }
             properties.FileOn = properties.FileOff = fileName;
@@ -231,7 +227,7 @@ namespace Hearts
             public bool IsOn { get; set; }
             public string FileOn { get; set; }
             public string FileOff { get; set; }
-            
+
         }
 
         private void Reset(object sender, EventArgs e)
@@ -275,9 +271,9 @@ namespace Hearts
                 if (!(cntrl is PictureBox)) continue;
 
                 int i = _propertyIndex.IndexOf(cntrl.Name);
-                if(_propertyList[i].Suit != suit) continue;
+                if (_propertyList[i].Suit != suit) continue;
                 cntrl.Visible = isVisible;
-                
+
             }
         }
 
@@ -323,7 +319,7 @@ namespace Hearts
                     (int)(cntrl.Location.X * _coefResizeW)
                     , x);
             }
-        }        
+        }
     }
 
 }

@@ -1,6 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
 using System.Windows.Forms;
 
 namespace Hearts
@@ -17,7 +15,7 @@ namespace Hearts
             Application.SetCompatibleTextRenderingDefault(false);
 
             Application.Run(new StartForm());
-            
+
         }
     }
 }
