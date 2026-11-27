@@ -1,6 +1,6 @@
 ﻿using System.Windows.Forms;
 
-namespace Hearts
+namespace CardHelper
 {
     public class DrawDeckOfCard
     {

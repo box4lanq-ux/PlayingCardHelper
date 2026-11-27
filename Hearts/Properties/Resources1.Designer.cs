@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace Hearts.Properties {
+namespace CardHelper.Properties {
     using System;
     
     

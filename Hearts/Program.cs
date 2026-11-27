@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Windows.Forms;
 
-namespace Hearts
+namespace CardHelper
 {
     static class Program
     {
